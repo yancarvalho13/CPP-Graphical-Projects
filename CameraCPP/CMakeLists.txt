@@ -1,11 +1,10 @@
-﻿cmake_minimum_required(VERSION 4.2)
-project(untitled)
+﻿cmake_minimum_required(VERSION 3.20)
+project(CameraCPP)
 
-set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD 17)
 
-include_directories(include)
-link_directories(lib)
+include_directories(${CMAKE_CURRENT_SOURCE_DIR}/include)
+link_directories(${CMAKE_CURRENT_SOURCE_DIR}/lib)
+add_executable(CameraCPP main.cpp)
 
-add_executable(untitled main.cpp)
-
-target_link_libraries(untitled PRIVATE SDL3)
+target_link_libraries(CameraCPP PRIVATE SDL3)

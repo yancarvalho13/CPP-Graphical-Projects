@@ -3,7 +3,8 @@
 #include <string>
 #include <windows.h>
 #include <SDL3/SDL.h>
-#include <SDl3/SDL_main.h>
+#include <SDL3/SDL_main.h>
+
 
 static SDL_Window *window = NULL;
 static SDL_Renderer *renderer = NULL;
